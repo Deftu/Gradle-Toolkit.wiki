@@ -5,7 +5,7 @@ processing with common replacements.
 # Usage
 Use the following tokens in your mod's
 resources for them to be replaced by
-the corresponding value.
+the corresponding value.\
 `${mod_version}`: The version of your mod.\
 `${mod_id}`: Your mod's mod ID.\
 `${mod_name}`: The name of your mod.\
