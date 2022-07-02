@@ -15,7 +15,7 @@ if both of those requirements are not met.
 GitHub data will automatically be collected and added
 to your project as a Gradle extension. This data can
 be used with `githubData`. You can read more about this
-[here](../github-data).
+[here](../GitHub-Data).
 
 The `xyz.unifycraft.gradle.tools.configure` and
 `xyz.unifycraft.gradle.tools.repo` plugins will automatically
