@@ -8,9 +8,9 @@ your code with your mod's data.
 
 # Usage
 The tokens that the plugin sets up are
-as follows:
-`@MC_VERSION@`: The Minecraft version you are building for.
-`@MOD_LOADER@`: The mod loader you are building for.
-`@MOD_NAME@`: The name of your mod.
-`@MOD_VERSION@`: The version of your mod.
+as follows:\
+`@MC_VERSION@`: The Minecraft version you are building for.\
+`@MOD_LOADER@`: The mod loader you are building for.\
+`@MOD_NAME@`: The name of your mod.\
+`@MOD_VERSION@`: The version of your mod.\
 `@MOD_ID@`: Your mod's mod ID.
