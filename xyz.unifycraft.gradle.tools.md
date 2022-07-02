@@ -46,3 +46,9 @@ of it, we will automatically configure everything for you. The Minecraft,
 mod loader and mappings dependencies will all be set up for you.
 
 # Extension
+The base plugin will also create a `unifycraft` extension, which for
+the most part just configures your dependencies for you. If you'd like
+to use the [Essential](https://essential.gg/) API, it provides a `useEssential`
+method which will automatically add the latest API version to your project as
+a dependency and set up the Essential launchwrapper. It also has utility methods
+to set up DJtheRedstoner's DevAuth mod for your development environment.
