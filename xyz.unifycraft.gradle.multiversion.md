@@ -5,8 +5,9 @@ is best used along with `xyz.unifycraft.gradle.tools` or
 
 To set up preprocessor, you're going to need to make
 multiple Gradle subprojects for each Minecraft version
-and platform that you want to support. To do this, set
-this up in your Gradle settings file:
+and platform that you want to support. To do this, it is
+recommended to use the Gradle Kotlin DSL for a more reliable
+setup. Set this up in your Gradle settings file:
 ```kts
 listOf(
     "1.8.9-forge",
@@ -19,3 +20,8 @@ listOf(
     }
 }
 ```
+Once the above is in your `settings.gradle.kts` file, rename
+what would be (or set up) your `build.gradle.kts` as `version.gradle.kts`.
+We do this because it's easier to understand what build file is used for
+your source. Your new `build.gradle`(`.kts`) file will now serve as a
+preprocessor config file.
