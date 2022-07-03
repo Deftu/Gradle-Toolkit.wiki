@@ -64,7 +64,7 @@ package com.example
 //#if MC<=11202
 import net.minecraft.launchwrapper.Launch
 import net.minecraftforge.fml.common.Loader
-//#elseif MC>=11404
+//#elseif MC>=11404 && FORGE==1
 //$$ import org.apache.maven.artifact.versioning.DefaultArtifactVersion
 //$$ import net.minecraftforge.fml.loading.FMLEnvironment
 //$$ import net.minecraftforge.fml.ModList
